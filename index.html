@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jaykritin T R | Aspiring AWS Cloud Engineer</title>
+  <meta name="description" content="Portfolio of JAYKRITIN THIRUPATHISWAMY RAMESH, an aspiring AWS Cloud Engineer based in Melbourne, Australia.">
+  <style>
+    /* Colours: edit these to restyle the whole page */
+    :root {
+      --bg: #0b0b0c;
+      --surface: #141416;
+      --border: #26262a;
+      --text: #ededed;
+      --muted: #9a9aa2;
+      --accent: #c9d1d9;   /* soft silver */
+      --accent-line: #4a5568;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+    /* Navigation */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(11, 11, 12, 0.9);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 60px; }
+    .logo { font-family: Georgia, "Times New Roman", serif; font-size: 1.1rem; letter-spacing: 0.04em; }
+    nav ul { list-style: none; display: flex; gap: 24px; }
+    nav a { color: var(--muted); font-size: 0.9rem; transition: color 0.2s; }
+    nav a:hover { color: var(--text); }
+
+    /* Hero */
+    .hero { padding: 110px 0 80px; }
+    .eyebrow { color: var(--muted); letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.78rem; }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: clamp(2.4rem, 7vw, 4rem);
+      line-height: 1.1;
+      margin: 16px 0;
+    }
+    .lead { color: var(--muted); font-size: 1.15rem; max-width: 600px; }
+    .buttons { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block; padding: 10px 22px; border-radius: 4px;
+      border: 1px solid var(--accent-line); font-size: 0.92rem;
+      transition: all 0.2s;
+    }
+    .btn.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .btn:hover { border-color: var(--text); transform: translateY(-1px); }
+
+    /* Sections */
+    section { padding: 64px 0; border-top: 1px solid var(--border); }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400; font-size: 1.8rem; margin-bottom: 24px;
+    }
+    p + p { margin-top: 14px; }
+    .muted { color: var(--muted); }
+
+    /* Project cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 28px;
+      margin-bottom: 20px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .card:hover { border-color: var(--accent-line); transform: translateY(-2px); }
+    .card h3 { font-family: Georgia, serif; font-weight: 400; font-size: 1.3rem; margin-bottom: 8px; }
+    .card .status { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+    .tags span {
+      border: 1px solid var(--border); color: var(--accent);
+      border-radius: 20px; padding: 2px 12px; font-size: 0.78rem;
+    }
+    .card-links a { color: var(--accent); font-size: 0.9rem; margin-right: 20px; border-bottom: 1px solid var(--accent-line); }
+    .card-links a:hover { color: var(--text); border-color: var(--text); }
+
+    /* Skills */
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .skill-box h3 { font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; font-weight: 400; }
+    .skill-box p { color: var(--text); }
+
+    /* Contact + footer */
+    .contact a { border-bottom: 1px solid var(--accent-line); }
+    .contact a:hover { border-color: var(--text); }
+    footer { padding: 32px 0 48px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.82rem; text-align: center; }
+
+    @media (max-width: 560px) {
+      nav ul { gap: 14px; }
+      .hero { padding: 70px 0 50px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="wrap">
+      <a href="#top" class="logo">JAYKRITIN T R</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow">AWS Cloud Engineering | Melbourne, Australia</p>
+      <h1>Building secure, reliable<br>cloud infrastructure.</h1>
+      <p class="lead">
+        Computer Science graduate and test engineer, now studying a Master of Information
+        Technology at RMIT and building hands-on AWS skills in networking, compute, storage,
+        and security.
+      </p>
+      <div class="buttons">
+        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn" href="https://github.com/jaykritin2909">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/t-r-jay-kritin">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p>
+        I hold a Bachelor of Computer Science and have over a year of experience as a Test
+        Engineer, where I learned to find what breaks and why. I am moving that mindset into
+        cloud engineering.
+      </p>
+      <p class="muted">
+        I learn by building: each project here is something I designed, deployed, tested, broke
+        on purpose, and fixed. This site is hosted on AWS itself.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+
+      <div class="card">
+        <p class="status">Completed</p>
+        <h3>Custom VPC: public web tier and private tier</h3>
+        <p class="muted">
+          A VPC built from scratch with public and private subnets across two Availability Zones,
+          an Internet Gateway, route tables, and security groups. A public nginx server is
+          reachable from the internet, while a private server is reachable only through it
+          (bastion host pattern). Tested by deliberately breaking the routing and diagnosing the
+          timeout.
+        </p>
+        <div class="tags">
+          <span>VPC</span><span>EC2</span><span>Route Tables</span><span>Security Groups</span><span>nginx</span>
+        </div>
+        <div class="card-links">
+          <a href="https://github.com/jaykritin2909/aws-vpc-foundation-lab">GitHub repository</a>
+          <!-- Add the video link here when you have it, then remove the comment marks:
+          <a href="YOUR-VIDEO-LINK">Video walkthrough</a> -->
+        </div>
+      </div>
+
+      <div class="card">
+        <p class="status">In progress</p>
+        <h3>This website: static hosting on S3 and CloudFront</h3>
+        <p class="muted">
+          A private S3 bucket served through CloudFront with Origin Access Control and HTTPS.
+          Next steps: automated deployment with GitHub Actions and the whole setup rebuilt in
+          Terraform.
+        </p>
+        <div class="tags">
+          <span>S3</span><span>CloudFront</span><span>IAM</span><span>HTTPS</span>
+        </div>
+        <div class="card-links">
+          <a href="https://github.com/jaykritin2909/my-portfolio">GitHub repository</a>
+        </div>
+      </div>
+
+      <!-- To add a project: copy one whole card block above and edit the text. -->
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill-box"><h3>Cloud</h3><p>AWS IAM, EC2, VPC. S3 and CloudFront in progress.</p></div>
+        <div class="skill-box"><h3>Networking</h3><p>CIDR, routing, security groups, SSH</p></div>
+        <div class="skill-box"><h3>Tools</h3><p>Linux, nginx, Git, GitHub</p></div>
+      </div>
+      <!-- Only list what you have actually done. Add more as you learn. -->
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="mailto:trjaykritin2999@gmail.com">trjaykritin2999@gmail.com</a><br>
+        LinkedIn: <a href="https://www.linkedin.com/in/t-r-jay-kritin">linkedin.com/in/t-r-jay-kritin</a><br>
+        GitHub: <a href="https://github.com/jaykritin2909">github.com/jaykritin2909</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>Hosted on AWS with S3 and CloudFront.</footer>
+
+</body>
+</html>
